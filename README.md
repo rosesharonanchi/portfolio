@@ -20,8 +20,8 @@ Built with **Next.js**, **Tailwind CSS**, and **Framer Motion**, the portfolio f
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
-cd <project-folder>
+git clone https://github.com/rosesharonanchi/portfolio 
+cd portfolio
 ```
 
 ### 2. Install dependencies
@@ -38,7 +38,7 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser to view the application.
 
-## 🌍 Hosting & Deployment
+## Hosting & Deployment
 
 This portfolio is hosted on **Vercel**, providing reliable hosting, fast performance, and seamless deployment for Next.js applications.
 
@@ -48,7 +48,7 @@ The website is accessible through my custom domain:
 
 **[https://rosesharonanchi.com](https://rosesharonanchi.com)**
 
-## 📬 Contact
+##  Contact
 
 Interested in collaborating, discussing a project, or learning more about my work?
 
@@ -56,4 +56,3 @@ Feel free to reach out through the contact form on my portfolio.
 
 ---
 
-© 2026 Rose Sharon Anchi. All rights reserved.
